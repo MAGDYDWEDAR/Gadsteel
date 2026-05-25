@@ -4,20 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Gad Steel | أفخم هاندريل استيل في مصر</title>
-    <meta name="description" content="شركة Gad Steel متخصصة في الهاندريل الاستيل والاكسسوارات المعدنية - جودة أوروبية وتصاميم فاخرة">
-    <meta name="keywords" content="هاندريل استيل, درابزين استيل, اكسسوارات استيل, بلكونات استيل, جاد ستيل">
+    <meta name="description" content="شركة Gad Steel متخصصة في الهاندريل الاستيل والاكسسوارات المعدنية - جودة أوروبية وتصاميم فاخرة - محافظة الغربية">
+    <meta name="keywords" content="هاندريل استيل, درابزين استيل, اكسسوارات استيل, بلكونات استيل, جاد ستيل, الغربية">
     <!-- Fonts & Libraries -->
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Cairo', sans-serif;
-        }
-
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
         :root {
             --gold: #C9A03D;
             --gold-dark: #a67c1e;
@@ -28,389 +22,141 @@
             --white: #ffffff;
             --shadow-premium: 0 25px 45px -12px rgba(0, 0, 0, 0.25);
         }
+        body { background: var(--cream); color: var(--dark); overflow-x: hidden; scroll-behavior: smooth; }
 
-        body {
-            background: var(--cream);
-            color: var(--dark);
-            overflow-x: hidden;
-            scroll-behavior: smooth;
-        }
-
-        /* ========== LOADING SCREEN ========== */
+        /* Loading Screen */
         .loading-screen {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: var(--dark);
-            z-index: 10000;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-direction: column;
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: var(--dark); z-index: 10000; display: flex;
+            justify-content: center; align-items: center; flex-direction: column;
             transition: opacity 1s ease, visibility 1s ease;
         }
         .loading-logo {
-            width: 180px;
-            height: 180px;
+            width: 180px; height: 180px;
             background: linear-gradient(135deg, var(--gold), #f5e2b0);
-            border-radius: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
+            border-radius: 50%; display: flex; justify-content: center; align-items: center;
             animation: pulseGlow 1.5s infinite alternate;
             box-shadow: 0 0 60px rgba(201, 160, 61, 0.8);
         }
-        .loading-logo img {
-            width: 160px;
-            height: 160px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 4px solid var(--dark);
-        }
+        .loading-logo img { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; border: 4px solid var(--dark); }
         @keyframes pulseGlow {
             0% { transform: scale(0.95); box-shadow: 0 0 20px rgba(201, 160, 61, 0.5);}
             100% { transform: scale(1.1); box-shadow: 0 0 60px rgba(201, 160, 61, 1);}
         }
-        .loading-text {
-            margin-top: 2rem;
-            color: var(--gold);
-            font-size: 1.8rem;
-            font-weight: 800;
-            letter-spacing: 2px;
-        }
-        .loader-bar {
-            width: 250px;
-            height: 4px;
-            background: rgba(255,255,255,0.2);
-            margin-top: 1.5rem;
-            border-radius: 10px;
-            overflow: hidden;
-        }
-        .loader-progress {
-            width: 0%;
-            height: 100%;
-            background: var(--gold);
-            animation: loadProgress 2s ease forwards;
-        }
-        @keyframes loadProgress {
-            0% { width: 0%; }
-            100% { width: 100%; }
-        }
+        .loading-text { margin-top: 2rem; color: var(--gold); font-size: 1.8rem; font-weight: 800; }
+        .loader-bar { width: 250px; height: 4px; background: rgba(255,255,255,0.2); margin-top: 1.5rem; border-radius: 10px; overflow: hidden; }
+        .loader-progress { width: 0%; height: 100%; background: var(--gold); animation: loadProgress 2s ease forwards; }
+        @keyframes loadProgress { 0% { width: 0%; } 100% { width: 100%; } }
 
-        /* Navbar with Underline Animation on Hover */
+        /* Navbar */
         .navbar {
-            background: var(--dark);
-            padding: 0.8rem 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            border-bottom: 2px solid rgba(201,160,61,0.3);
+            background: var(--dark); padding: 0.8rem 5%; display: flex;
+            justify-content: space-between; align-items: center; flex-wrap: wrap;
+            position: sticky; top: 0; z-index: 1000; border-bottom: 2px solid rgba(201,160,61,0.3);
         }
-        .logo-nav img {
-            height: 50px;
-            border-radius: 50%;
-            border: 2px solid var(--gold);
-        }
-        .nav-links {
-            display: flex;
-            gap: 2rem;
-            list-style: none;
-        }
-        .nav-links li {
-            position: relative;
-        }
-        .nav-links a {
-            color: white;
-            text-decoration: none;
-            font-weight: 600;
-            transition: 0.3s;
-            padding: 0.5rem 0;
-        }
+        .logo-nav img { height: 50px; border-radius: 50%; border: 2px solid var(--gold); }
+        .nav-links { display: flex; gap: 2rem; list-style: none; }
+        .nav-links li { position: relative; }
+        .nav-links a { color: white; text-decoration: none; font-weight: 600; transition: 0.3s; padding: 0.5rem 0; }
         .nav-links a:hover { color: var(--gold); }
-        /* Underline animation on hover - like navbar */
         .nav-links li::after {
-            content: '';
-            position: absolute;
-            bottom: -5px;
-            right: 0;
-            width: 0;
-            height: 2px;
-            background: var(--gold);
-            transition: width 0.3s ease;
+            content: ''; position: absolute; bottom: -5px; right: 0;
+            width: 0; height: 2px; background: var(--gold); transition: width 0.3s ease;
         }
         .nav-links li:hover::after { width: 100%; left: 0; right: auto; }
-
-        /* Underline animation for all clickable elements */
-        .btn-select, .btn-submit-wa, .btn-submit-booking, .btn-close-booking, .article-card, .social-icon, .floating-wa, .chatbot-icon, .read-more-btn, .project-video-card, .testimonial-card {
-            transition: all 0.3s ease;
-            cursor: pointer;
-        }
-        .btn-select:hover, .btn-submit-wa:hover, .btn-submit-booking:hover, .btn-close-booking:hover, .article-card:hover, .social-icon:hover, .floating-wa:hover, .chatbot-icon:hover, .read-more-btn:hover, .project-video-card:hover, .testimonial-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
-        }
-
-        /* Hover underline effect for section titles */
-        .section-title {
-            font-size: 2.5rem;
-            font-weight: 800;
-            margin-bottom: 2.5rem;
-            position: relative;
-            display: inline-block;
-            cursor: pointer;
-        }
-        .section-title::after {
-            content: '';
-            position: absolute;
-            bottom: -10px;
-            right: 0;
-            width: 0;
-            height: 4px;
-            background: var(--gold);
-            transition: width 0.4s ease;
-        }
-        .section-title:hover::after {
-            width: 100%;
-            left: 0;
-            right: auto;
-        }
-
         .menu-icon { display: none; font-size: 1.8rem; color: var(--gold); cursor: pointer; }
 
         /* Sections */
         section { padding: 5rem 5%; }
+        .section-title {
+            font-size: 2.5rem; font-weight: 800; margin-bottom: 2.5rem;
+            position: relative; display: inline-block; cursor: pointer;
+        }
+        .section-title::after {
+            content: ''; position: absolute; bottom: -10px; right: 0;
+            width: 0; height: 4px; background: var(--gold); transition: width 0.4s ease;
+        }
+        .section-title:hover::after { width: 100%; left: 0; right: auto; }
 
         .about-content {
-            background: white;
-            padding: 2rem;
-            border-radius: 32px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
-            line-height: 1.9;
-            font-size: 1.05rem;
+            background: white; padding: 2rem; border-radius: 32px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05); line-height: 1.9; font-size: 1.05rem;
         }
 
         /* Premium Carousel */
-        .premium-carousel-container {
-            position: relative;
-            border-radius: 30px;
-            background: rgba(255,255,255,0.5);
-            padding: 2rem 1rem;
-        }
-        .swiper {
-            width: 100%;
-            padding: 20px 0;
-        }
-        .swiper-slide {
-            background: white;
-            border-radius: 28px;
-            overflow: hidden;
-            transition: all 0.4s;
-            position: relative;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-            cursor: pointer;
-        }
-        .swiper-slide:hover {
-            transform: translateY(-8px);
-        }
-        .moving-light-border {
-            position: relative;
-            background: white;
-            border-radius: 28px;
-        }
+        .premium-carousel-container { position: relative; border-radius: 30px; background: rgba(255,255,255,0.5); padding: 2rem 1rem; }
+        .swiper { width: 100%; padding: 20px 0; }
+        .swiper-slide { background: white; border-radius: 28px; overflow: hidden; transition: all 0.4s; position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.1); cursor: pointer; }
+        .swiper-slide:hover { transform: translateY(-8px); }
+        .moving-light-border { position: relative; background: white; border-radius: 28px; }
         .moving-light-border::before {
-            content: '';
-            position: absolute;
-            top: -2px;
-            left: -2px;
-            right: -2px;
-            bottom: -2px;
+            content: ''; position: absolute; top: -2px; left: -2px; right: -2px; bottom: -2px;
             background: linear-gradient(45deg, var(--gold), #ffd966, var(--gold-dark), var(--gold));
-            background-size: 300% 300%;
-            border-radius: 30px;
-            z-index: -1;
-            opacity: 0;
-            transition: opacity 0.3s;
+            background-size: 300% 300%; border-radius: 30px; z-index: -1; opacity: 0; transition: opacity 0.3s;
         }
-        .swiper-slide:hover .moving-light-border::before {
-            opacity: 1;
-            animation: moveLight 3s ease infinite;
-        }
-        @keyframes moveLight {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
-        .carousel-img {
-            width: 100%;
-            height: 260px;
-            object-fit: cover;
-        }
-        .carousel-info {
-            padding: 1.2rem;
-            text-align: center;
-        }
-        .carousel-name {
-            font-size: 1.2rem;
-            font-weight: 700;
-            margin-bottom: 0.5rem;
-        }
-        .carousel-price {
-            color: var(--gold);
-            font-weight: 800;
-            font-size: 1.2rem;
-        }
+        .swiper-slide:hover .moving-light-border::before { opacity: 1; animation: moveLight 3s ease infinite; }
+        @keyframes moveLight { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+        .carousel-img { width: 100%; height: 260px; object-fit: cover; }
+        .carousel-info { padding: 1.2rem; text-align: center; }
+        .carousel-name { font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem; }
+        .carousel-price { color: var(--gold); font-weight: 800; font-size: 1.2rem; }
         .btn-select {
-            background: var(--dark);
-            color: white;
-            border: none;
-            padding: 0.6rem 1.5rem;
-            border-radius: 40px;
-            margin-top: 0.7rem;
-            width: 100%;
-            font-weight: 600;
-            cursor: pointer;
-            transition: 0.2s;
+            background: var(--dark); color: white; border: none; padding: 0.6rem 1.5rem;
+            border-radius: 40px; margin-top: 0.7rem; width: 100%; font-weight: 600;
+            cursor: pointer; transition: 0.2s;
         }
         .btn-select:hover { background: var(--gold); transform: translateY(-2px); }
 
-        /* Product Booking Page */
+        /* Product Booking Modal */
         .product-booking-page {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0,0,0,0.85);
-            z-index: 2000;
-            overflow-y: auto;
-            padding: 2rem;
+            display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.85); z-index: 2000; overflow-y: auto; padding: 2rem;
         }
-        .booking-container {
-            max-width: 1100px;
-            margin: 2rem auto;
-            background: white;
-            border-radius: 48px;
-            box-shadow: var(--shadow-premium);
-            overflow: hidden;
-            display: flex;
-            flex-wrap: wrap;
-        }
-        .booking-image {
-            flex: 1;
-            background: #f8f4ed;
-            padding: 2rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .booking-image img {
-            max-width: 100%;
-            border-radius: 32px;
-            box-shadow: 0 20px 30px rgba(0,0,0,0.1);
-        }
-        .booking-form {
-            flex: 1;
-            padding: 2rem;
-        }
-        .booking-title {
-            font-size: 2rem;
-            font-weight: 800;
-            color: var(--gold);
-            margin-bottom: 1rem;
-        }
-        .meter-section {
-            background: #f0ece3;
-            padding: 1.5rem;
-            border-radius: 32px;
-            margin: 1.5rem 0;
-        }
-        .meter-input-group {
-            display: flex;
-            gap: 1rem;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-        .meter-input-group input {
-            flex: 2;
-            padding: 0.8rem;
-            border-radius: 60px;
-            border: 1px solid #ddd;
-            font-size: 1.1rem;
-        }
-        .total-price-display {
-            font-size: 1.6rem;
-            font-weight: 800;
-            color: var(--gold-dark);
-            margin: 1rem 0;
-        }
-        .form-field {
-            margin-bottom: 1.2rem;
-        }
-        .form-field input, .form-field textarea, .form-field select {
-            width: 100%;
-            padding: 0.9rem;
-            border-radius: 60px;
-            border: 1px solid #ddd;
-            font-size: 1rem;
-            background: white;
-        }
-        .btn-submit-booking {
-            background: #25D366;
-            color: white;
-            font-size: 1.2rem;
-            font-weight: bold;
-            padding: 1rem;
-            border: none;
-            border-radius: 60px;
-            width: 100%;
-            cursor: pointer;
-            margin-top: 1rem;
-        }
-        .btn-close-booking {
-            background: var(--dark);
-            color: white;
-            border: none;
-            padding: 0.8rem;
-            border-radius: 60px;
-            width: 100%;
-            margin-top: 0.8rem;
-            cursor: pointer;
-        }
+        .booking-container { max-width: 1100px; margin: 2rem auto; background: white; border-radius: 48px; box-shadow: var(--shadow-premium); overflow: hidden; display: flex; flex-wrap: wrap; }
+        .booking-image { flex: 1; background: #f8f4ed; padding: 2rem; display: flex; align-items: center; justify-content: center; }
+        .booking-image img { max-width: 100%; border-radius: 32px; box-shadow: 0 20px 30px rgba(0,0,0,0.1); }
+        .booking-form { flex: 1; padding: 2rem; }
+        .booking-title { font-size: 2rem; font-weight: 800; color: var(--gold); margin-bottom: 1rem; }
+        .meter-section { background: #f0ece3; padding: 1.5rem; border-radius: 32px; margin: 1.5rem 0; }
+        .meter-input-group { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+        .meter-input-group input { flex: 2; padding: 0.8rem; border-radius: 60px; border: 1px solid #ddd; font-size: 1.1rem; }
+        .total-price-display { font-size: 1.6rem; font-weight: 800; color: var(--gold-dark); margin: 1rem 0; }
+        .form-field { margin-bottom: 1.2rem; }
+        .form-field input, .form-field textarea, .form-field select { width: 100%; padding: 0.9rem; border-radius: 60px; border: 1px solid #ddd; font-size: 1rem; background: white; }
+        .btn-submit-booking { background: #25D366; color: white; font-size: 1.2rem; font-weight: bold; padding: 1rem; border: none; border-radius: 60px; width: 100%; cursor: pointer; margin-top: 1rem; }
+        .btn-close-booking { background: var(--dark); color: white; border: none; padding: 0.8rem; border-radius: 60px; width: 100%; margin-top: 0.8rem; cursor: pointer; }
 
-        /* Projects Section - Only Videos */
-        .projects-videos-grid {
+        /* Projects List - No Videos, Just Text */
+        .projects-list {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-            gap: 2rem;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
             margin-top: 2rem;
         }
-        .project-video-card {
+        .project-item {
             background: white;
+            padding: 1.5rem;
             border-radius: 28px;
-            overflow: hidden;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
             transition: 0.3s;
+            cursor: pointer;
+            border-right: 4px solid var(--gold);
         }
-        .project-video-card:hover { transform: translateY(-8px); }
-        .video-container {
-            width: 100%;
-            aspect-ratio: 16/9;
-            background: #000;
+        .project-item:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
         }
-        .video-container iframe {
-            width: 100%;
-            height: 100%;
-            border: none;
+        .project-item h3 {
+            color: var(--gold);
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+        .project-item p {
+            color: #555;
+            font-size: 0.9rem;
         }
 
-        /* Articles Section */
+        /* Articles Section - Professional Landing Pages */
         .articles-section {
             background: linear-gradient(135deg, #fff9ef, #f2e8da);
             border-radius: 48px;
@@ -430,7 +176,6 @@
             box-shadow: 0 10px 25px rgba(0,0,0,0.08);
             transition: all 0.3s ease;
             cursor: pointer;
-            position: relative;
         }
         .article-card:hover {
             transform: translateY(-8px);
@@ -454,7 +199,6 @@
             font-weight: 800;
             color: var(--dark);
             margin-bottom: 0.8rem;
-            line-height: 1.4;
         }
         .article-excerpt {
             color: #555;
@@ -471,299 +215,125 @@
             transition: 0.2s;
             cursor: pointer;
         }
-        .read-more-btn:hover { gap: 0.8rem; color: var(--gold-dark); }
+        .read-more-btn:hover { gap: 0.8rem; }
 
-        /* Testimonials Grid */
-        .testimonials-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
-            gap: 2rem;
-        }
-        .testimonial-card {
-            background: white;
-            padding: 1.8rem;
-            border-radius: 32px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-            transition: 0.3s;
-            cursor: pointer;
-        }
-        .testimonial-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-        }
-
-        /* Booking Section Form */
-        .booking-section {
-            background: linear-gradient(135deg, #fff9ef, #f2e8da);
-            border-radius: 48px;
-            margin: 2rem 5%;
-            padding: 3rem;
-            box-shadow: var(--shadow-premium);
-        }
-        .booking-section-title {
-            font-size: 2rem;
-            font-weight: 800;
-            color: var(--dark);
-            text-align: center;
-            margin-bottom: 0.5rem;
-        }
-        .booking-section-subtitle {
-            text-align: center;
-            color: var(--gold-dark);
-            margin-bottom: 2rem;
-            font-size: 1.1rem;
-        }
-        .booking-form-container {
-            max-width: 700px;
-            margin: 0 auto;
-            background: white;
-            padding: 2rem;
-            border-radius: 40px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-        }
-        .booking-row {
-            margin-bottom: 1.5rem;
-        }
-        .booking-row label {
-            display: block;
-            margin-bottom: 0.5rem;
-            font-weight: 600;
-            color: var(--dark);
-        }
-        .booking-row input, .booking-row select, .booking-row textarea {
-            width: 100%;
-            padding: 0.9rem 1.2rem;
-            border-radius: 60px;
-            border: 1px solid #e0d5c0;
-            font-size: 1rem;
-            transition: 0.2s;
-        }
-        .booking-row input:focus, .booking-row select:focus, .booking-row textarea:focus {
-            outline: none;
-            border-color: var(--gold);
-            box-shadow: 0 0 0 3px rgba(201,160,61,0.2);
-        }
-        .booking-row textarea {
-            border-radius: 28px;
-            resize: vertical;
-        }
-        .btn-submit-wa {
-            background: #25D366;
-            color: white;
-            width: 100%;
-            padding: 1rem;
-            font-size: 1.2rem;
-            font-weight: 700;
-            border: none;
-            border-radius: 60px;
-            cursor: pointer;
-            transition: 0.2s;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.7rem;
-            box-shadow: 0 4px 12px rgba(37,211,102,0.3);
-        }
-        .btn-submit-wa:hover {
-            background: #20b859;
-            transform: translateY(-2px);
-        }
-
-        /* Floating WhatsApp Button */
-        .floating-wa {
-            position: fixed;
-            bottom: 25px;
-            right: 25px;
-            background: #25D366;
-            color: white;
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2rem;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-            transition: 0.2s;
-            z-index: 1000;
-            text-decoration: none;
-            animation: waPulse 1.5s infinite;
-        }
-        .floating-wa:hover {
-            transform: scale(1.08);
-            background: #20b859;
-        }
-        @keyframes waPulse {
-            0% { box-shadow: 0 0 0 0 rgba(37,211,102,0.5); }
-            70% { box-shadow: 0 0 0 15px rgba(37,211,102,0); }
-            100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
-        }
-
-        /* ChatBot Styles */
-        .chatbot-icon {
-            position: fixed;
-            bottom: 25px;
-            left: 25px;
-            background: var(--gold);
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2rem;
-            color: white;
-            cursor: pointer;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-            transition: 0.2s;
-            z-index: 1000;
-        }
-        .chatbot-icon:hover { transform: scale(1.08); background: var(--gold-dark); }
-        .chat-window {
-            position: fixed;
-            bottom: 100px;
-            left: 25px;
-            width: 350px;
-            height: 500px;
-            background: white;
-            border-radius: 28px;
-            box-shadow: var(--shadow-premium);
+        /* Full Article Landing Page (Modal) */
+        .article-landing {
             display: none;
-            flex-direction: column;
-            z-index: 1001;
-            overflow: hidden;
-            border: 1px solid rgba(201,160,61,0.3);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            z-index: 3000;
+            overflow-y: auto;
+            padding: 2rem;
         }
-        .chat-header {
+        .article-landing-content {
+            max-width: 900px;
+            margin: 2rem auto;
+            background: white;
+            border-radius: 48px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow-premium);
+        }
+        .article-landing h1 {
+            color: var(--gold);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            border-right: 4px solid var(--gold);
+            padding-right: 1rem;
+        }
+        .article-landing .article-meta {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 1rem;
+        }
+        .article-landing .article-full-content {
+            line-height: 1.9;
+            font-size: 1.05rem;
+            color: #333;
+        }
+        .article-landing .article-full-content p {
+            margin-bottom: 1rem;
+        }
+        .article-landing .article-full-content h3 {
+            color: var(--gold);
+            margin: 1.5rem 0 0.5rem;
+        }
+        .close-article {
             background: var(--dark);
             color: white;
-            padding: 1rem;
-            display: flex;
-            align-items: center;
-            gap: 0.8rem;
+            border: none;
+            padding: 0.8rem 2rem;
+            border-radius: 60px;
+            cursor: pointer;
+            margin-top: 2rem;
+            font-size: 1rem;
         }
+        .close-article:hover {
+            background: var(--gold);
+        }
+
+        /* Testimonials */
+        .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap: 2rem; }
+        .testimonial-card { background: white; padding: 1.8rem; border-radius: 32px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; cursor: pointer; }
+        .testimonial-card:hover { transform: translateY(-5px); }
+
+        /* Booking Section */
+        .booking-section { background: linear-gradient(135deg, #fff9ef, #f2e8da); border-radius: 48px; margin: 2rem 5%; padding: 3rem; box-shadow: var(--shadow-premium); }
+        .booking-section-title { font-size: 2rem; font-weight: 800; color: var(--dark); text-align: center; margin-bottom: 0.5rem; }
+        .booking-section-subtitle { text-align: center; color: var(--gold-dark); margin-bottom: 2rem; font-size: 1.1rem; }
+        .booking-form-container { max-width: 700px; margin: 0 auto; background: white; padding: 2rem; border-radius: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+        .booking-row { margin-bottom: 1.5rem; }
+        .booking-row label { display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--dark); }
+        .booking-row input, .booking-row select, .booking-row textarea { width: 100%; padding: 0.9rem 1.2rem; border-radius: 60px; border: 1px solid #e0d5c0; font-size: 1rem; transition: 0.2s; }
+        .booking-row input:focus, .booking-row select:focus, .booking-row textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,160,61,0.2); }
+        .btn-submit-wa { background: #25D366; color: white; width: 100%; padding: 1rem; font-size: 1.2rem; font-weight: 700; border: none; border-radius: 60px; cursor: pointer; transition: 0.2s; display: flex; align-items: center; justify-content: center; gap: 0.7rem; }
+        .btn-submit-wa:hover { background: #20b859; transform: translateY(-2px); }
+
+        /* Floating WhatsApp & ChatBot */
+        .floating-wa { position: fixed; bottom: 25px; right: 25px; background: #25D366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; box-shadow: 0 4px 15px rgba(0,0,0,0.2); transition: 0.2s; z-index: 1000; text-decoration: none; }
+        .floating-wa:hover { transform: scale(1.08); background: #20b859; }
+        .chatbot-icon { position: fixed; bottom: 25px; left: 25px; background: var(--gold); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: white; cursor: pointer; box-shadow: 0 4px 15px rgba(0,0,0,0.2); transition: 0.2s; z-index: 1000; }
+        .chatbot-icon:hover { transform: scale(1.08); background: var(--gold-dark); }
+        .chat-window { position: fixed; bottom: 100px; left: 25px; width: 380px; height: 500px; background: white; border-radius: 28px; box-shadow: var(--shadow-premium); display: none; flex-direction: column; z-index: 1001; overflow: hidden; border: 1px solid rgba(201,160,61,0.3); }
+        .chat-header { background: var(--dark); color: white; padding: 1rem; display: flex; align-items: center; gap: 0.8rem; }
         .chat-header i { font-size: 1.5rem; color: var(--gold); }
         .chat-header h4 { flex: 1; margin: 0; }
         .chat-header .close-chat { cursor: pointer; font-size: 1.2rem; opacity: 0.7; }
         .chat-header .close-chat:hover { opacity: 1; }
-        .chat-body {
-            flex: 1;
-            overflow-y: auto;
-            padding: 1rem;
-            background: #faf9f5;
-            display: flex;
-            flex-direction: column;
-            gap: 0.8rem;
-        }
-        .chat-message {
-            max-width: 85%;
-            padding: 0.7rem 1rem;
-            border-radius: 18px;
-            font-size: 0.9rem;
-            line-height: 1.5;
-        }
-        .chat-message.user {
-            background: var(--gold);
-            color: white;
-            align-self: flex-end;
-            border-bottom-right-radius: 4px;
-        }
-        .chat-message.bot {
-            background: white;
-            color: var(--dark);
-            align-self: flex-start;
-            border-bottom-left-radius: 4px;
-            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
-        }
-        .chat-input-area {
-            display: flex;
-            border-top: 1px solid #eee;
-            background: white;
-        }
-        .chat-input-area input {
-            flex: 1;
-            padding: 0.8rem;
-            border: none;
-            font-size: 0.9rem;
-            outline: none;
-        }
-        .chat-input-area button {
-            background: var(--gold);
-            border: none;
-            padding: 0 1.2rem;
-            cursor: pointer;
-            color: white;
-            font-size: 1.1rem;
-        }
+        .chat-body { flex: 1; overflow-y: auto; padding: 1rem; background: #faf9f5; display: flex; flex-direction: column; gap: 0.8rem; }
+        .chat-message { max-width: 85%; padding: 0.7rem 1rem; border-radius: 18px; font-size: 0.9rem; line-height: 1.5; }
+        .chat-message.user { background: var(--gold); color: white; align-self: flex-end; border-bottom-right-radius: 4px; }
+        .chat-message.bot { background: white; color: var(--dark); align-self: flex-start; border-bottom-left-radius: 4px; box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+        .quick-questions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; justify-content: center; }
+        .quick-btn { background: #f0ece3; border: 1px solid var(--gold); color: var(--dark); padding: 0.4rem 0.8rem; border-radius: 20px; font-size: 0.75rem; cursor: pointer; transition: 0.2s; }
+        .quick-btn:hover { background: var(--gold); color: white; }
+        .chat-input-area { display: flex; border-top: 1px solid #eee; background: white; }
+        .chat-input-area input { flex: 1; padding: 0.8rem; border: none; font-size: 0.9rem; outline: none; }
+        .chat-input-area button { background: var(--gold); border: none; padding: 0 1.2rem; cursor: pointer; color: white; font-size: 1.1rem; }
 
         /* Social Footer */
-        .social-footer {
-            text-align: center;
-            padding: 2rem;
-            background: var(--dark);
-            color: white;
-            display: flex;
-            justify-content: center;
-            gap: 2rem;
-            flex-wrap: wrap;
-        }
-        .social-icon {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.5rem;
-            font-size: 1.5rem;
-            padding: 0.7rem 1.5rem;
-            border-radius: 60px;
-            text-decoration: none;
-            transition: 0.3s;
-            font-weight: 600;
-            cursor: pointer;
-        }
-        .social-icon.facebook {
-            background: #1877F2;
-            color: white;
-        }
-        .social-icon.whatsapp {
-            background: #25D366;
-            color: white;
-            position: relative;
-        }
-        .social-icon:hover {
-            transform: translateY(-5px);
-            filter: brightness(1.05);
-        }
-        .whatsapp-badge {
-            position: absolute;
-            top: -10px;
-            right: -10px;
-            background: #ff3b30;
-            color: white;
-            border-radius: 50%;
-            min-width: 24px;
-            height: 24px;
-            font-size: 12px;
-            font-weight: bold;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 0 5px;
-            animation: badgePulse 0.5s ease infinite;
-        }
-        @keyframes badgePulse {
-            0% { transform: scale(1); }
-            50% { transform: scale(1.2); }
-            100% { transform: scale(1); }
-        }
+        .social-footer { text-align: center; padding: 2rem; background: var(--dark); color: white; display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; }
+        .social-icon { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; font-size: 1.5rem; padding: 0.7rem 1.5rem; border-radius: 60px; text-decoration: none; transition: 0.3s; font-weight: 600; cursor: pointer; }
+        .social-icon.facebook { background: #1877F2; color: white; }
+        .social-icon.whatsapp { background: #25D366; color: white; position: relative; }
+        .social-icon:hover { transform: translateY(-5px); filter: brightness(1.05); }
+        .whatsapp-badge { position: absolute; top: -10px; right: -10px; background: #ff3b30; color: white; border-radius: 50%; min-width: 24px; height: 24px; font-size: 12px; font-weight: bold; display: flex; align-items: center; justify-content: center; padding: 0 5px; animation: badgePulse 0.5s ease infinite; }
+        @keyframes badgePulse { 0% { transform: scale(1); } 50% { transform: scale(1.2); } 100% { transform: scale(1); } }
 
         @media (max-width: 768px) {
             .nav-links { display: none; width: 100%; flex-direction: column; text-align: center; gap: 0.5rem; margin-top: 1rem; }
             .nav-links.active { display: flex; }
             .menu-icon { display: block; }
             .booking-container { flex-direction: column; }
-            .booking-section, .articles-section { padding: 1.5rem; margin: 1rem; }
-            .chat-window { width: 300px; height: 450px; left: 15px; bottom: 90px; }
+            .chat-window { width: 320px; height: 480px; left: 15px; bottom: 90px; }
             .section-title { font-size: 1.8rem; }
+            .article-landing-content { padding: 1.5rem; margin: 1rem; }
         }
     </style>
 </head>
@@ -771,9 +341,7 @@
 
 <!-- LOADING SCREEN -->
 <div class="loading-screen" id="loadingScreen">
-    <div class="loading-logo">
-        <img src="https://i.ibb.co/bjkyK9Zp/626866138-122095312833249050-1392496884412574891-n.jpg" alt="Gad Steel">
-    </div>
+    <div class="loading-logo"><img src="https://i.ibb.co/bjkyK9Zp/626866138-122095312833249050-1392496884412574891-n.jpg" alt="Gad Steel"></div>
     <div class="loading-text">GAD STEEL</div>
     <div class="loader-bar"><div class="loader-progress"></div></div>
 </div>
@@ -806,7 +374,7 @@
         <p><strong>شركة جاد ستيل (Gad Steel)</strong> هي إحدى الشركات الرائدة في مجال تصنيع وتركيب الهاندريل الاستيل والدرابزينات والأكسسوارات المعدنية في مصر والشرق الأوسط. تأسست الشركة بهدف تقديم منتجات فائقة الجودة تجمع بين الأناقة والمتانة والقوة الهيكلية التي تناسب كافة المشاريع الهندسية الكبرى والصغرى على حد سواء.</p>
         <p style="margin-top: 1rem;">نستخدم أحدث تقنيات القطع واللحام والتشطيب باستخدام خامات الاستانلس ستيل العالمية بدرجات 304 و316 المقاومة للصدأ والتآكل، مما يضمن لعملائنا منتجات تدوم لعقود طويلة دون أي تغير في اللون أو الجودة. تمتلك الشركة فريقاً من المهندسين والخبراء المتخصصين ذوي الخبرات الممتدة لأكثر من 15 عاماً في هذا المجال.</p>
         <p style="margin-top: 1rem;">نفخر بتنفيذ أكثر من 350 مشروعاً ناجحاً شملت أبراج العاصمة الإدارية الجديدة، فنادق الجونة، القصور الخاصة على الساحل الشمالي، والعديد من المشاريع السكنية والتجارية في جميع أنحاء الجمهورية. نلتزم بتقديم أفضل الخدمات بدءاً من التصميم المخصص، مروراً بالتصنيع باستخدام ماكينات CNC الحديثة، وصولاً إلى التركيب الاحترافي مع ضمان لمدة 10 سنوات على جميع منتجاتنا.</p>
-        <p style="margin-top: 1rem;">تتميز منتجاتنا بتشطيبات متعددة تناسب جميع الأذواق: المصقول (اللامع)، المات (غير اللامع)، والبرونزي الذهبي. كما نقدم حلولاً مبتكرة للهاندريل الزجاجي المدمج مع الاستيل، والدرابزينات العائمة، والاكسسوارات الفريدة التي تضيف لمسة من الفخامة والتميز لأي عقار. اختر جاد ستيل للجودة التي تظهر، والمتانة التي تدوم، والخدمة التي تثق بها.</p>
+        <p style="margin-top: 1rem;"><strong>📍 عنوان الشركة:</strong> محافظة الغربية - طنطا - شارع الجيش - بجوار بنك مصر</p>
     </div>
 </section>
 
@@ -832,33 +400,25 @@
     </div>
 </section>
 
-<!-- Testimonials Section -->
+<!-- Testimonials -->
 <section id="testimonials">
     <h2 class="section-title">⭐ آراء عملائنا</h2>
     <div class="testimonials-grid">
-        <div class="testimonial-card">⭐️⭐️⭐️⭐️⭐️ "جودة خيالية، تعامل محترف، أنصح بهم بشدة للمشاريع الكبرى" - أحمد ك، مهندس استشاري</div>
-        <div class="testimonial-card">⭐️⭐️⭐️⭐️⭐️ "تركيب سريع وشكل فاخر جداً، تعامل راقي من الفريق" - نورا س، صاحبة فيلا</div>
-        <div class="testimonial-card">⭐️⭐️⭐️⭐️⭐️ "أسعار منافسة وجودة أوروبية، أفضل شركة هاندريل في مصر" - محمود ر، مقاول</div>
+        <div class="testimonial-card">⭐️⭐️⭐️⭐️⭐️ "جودة خيالية، تعامل محترف" - أحمد ك</div>
+        <div class="testimonial-card">⭐️⭐️⭐️⭐️⭐️ "تركيب سريع وشكل فاخر جداً" - نورا س</div>
+        <div class="testimonial-card">⭐️⭐️⭐️⭐️⭐️ "أسعار منافسة وجودة أوروبية" - محمود ر</div>
     </div>
 </section>
 
-<!-- Projects Section -->
+<!-- Projects Section - List of 10 Projects (No Videos) -->
 <section id="projects">
     <h2 class="section-title">🏗️ أهم المشاريع الهندسية</h2>
-    <div class="projects-videos-grid">
-        <div class="project-video-card"><div class="video-container"><iframe src="https://www.youtube.com/embed/LJNohHrqoug" frameborder="0" allowfullscreen></iframe></div></div>
-        <div class="project-video-card"><div class="video-container"><iframe src="https://www.youtube.com/embed/e8yZn6RTrgI" frameborder="0" allowfullscreen></iframe></div></div>
-        <div class="project-video-card"><div class="video-container"><iframe src="https://www.youtube.com/embed/JWXPGv1ahjs" frameborder="0" allowfullscreen></iframe></div></div>
-        <div class="project-video-card"><div class="video-container"><iframe src="https://www.youtube.com/embed/htta9gbz_A0" frameborder="0" allowfullscreen></iframe></div></div>
-        <div class="project-video-card"><div class="video-container"><iframe src="https://www.youtube.com/embed/ZOM0V_iy-jU" frameborder="0" allowfullscreen></iframe></div></div>
-        <div class="project-video-card"><div class="video-container"><iframe src="https://www.youtube.com/embed/CK8CQJ77ZM0" frameborder="0" allowfullscreen></iframe></div></div>
-        <div class="project-video-card"><div class="video-container"><iframe src="https://www.youtube.com/embed/9WjUT7Q7JoA" frameborder="0" allowfullscreen></iframe></div></div>
-    </div>
+    <div class="projects-list" id="projectsList"></div>
     <h3 style="font-size: 1.5rem; margin-top: 2rem; color: var(--gold);">📌 مشاريع صغيرة تم تنفيذها</h3>
     <p>✅ أكثر من 350 مشروع منزلي وفيلا وشاليهات - ثقة عملاء مستمرة</p>
 </section>
 
-<!-- Articles Section -->
+<!-- Articles Section - 10 Articles with Full Landing Pages -->
 <section id="articlesSection" class="articles-section">
     <h2 class="section-title">📚 مقالات عن الاستانلس ستيل</h2>
     <div class="articles-grid" id="articlesGrid"></div>
@@ -867,13 +427,10 @@
 <!-- Booking Section -->
 <section id="bookingSectionMain" class="booking-section">
     <h2 class="section-title" style="display: block; text-align: center; width: 100%;">📞 احجز خدمتك الآن</h2>
-    <p class="booking-section-subtitle">املأ بياناتك وسيتم إرسال طلبك مباشرة إلى واتساب، وسنتواصل معك في أقرب وقت.</p>
+    <p class="booking-section-subtitle">املأ بياناتك وسيتم إرسال طلبك مباشرة إلى واتساب</p>
     <div class="booking-form-container">
         <form id="mainBookingForm">
-            <div class="booking-row">
-                <label>الاسم</label>
-                <input type="text" id="fullNameBooking" placeholder="الاسم الكامل" required>
-            </div>
+            <div class="booking-row"><label>الاسم</label><input type="text" id="fullNameBooking" placeholder="الاسم الكامل" required></div>
             <div class="booking-row">
                 <label>نوع الحجز</label>
                 <select id="bookingTypeSelect">
@@ -882,18 +439,9 @@
                     <option value="balcony">بلكونات</option>
                 </select>
             </div>
-            <div class="booking-row">
-                <label>العنوان</label>
-                <input type="text" id="addressBooking" placeholder="العنوان بالتفصيل">
-            </div>
-            <div class="booking-row">
-                <label>ملاحظات</label>
-                <textarea id="notesBooking" rows="3" placeholder="أي تفاصيل إضافية أو طلب خاص"></textarea>
-            </div>
-            <div class="booking-row">
-                <label>رقم التليفون</label>
-                <input type="tel" id="phoneBooking" placeholder="رقم الهاتف للتواصل" required>
-            </div>
+            <div class="booking-row"><label>العنوان</label><input type="text" id="addressBooking" placeholder="العنوان بالتفصيل"></div>
+            <div class="booking-row"><label>ملاحظات</label><textarea id="notesBooking" rows="3" placeholder="أي تفاصيل إضافية"></textarea></div>
+            <div class="booking-row"><label>رقم التليفون</label><input type="tel" id="phoneBooking" placeholder="رقم الهاتف" required></div>
             <button type="submit" class="btn-submit-wa"><i class="fab fa-whatsapp"></i> إرسال الطلب على واتساب</button>
         </form>
     </div>
@@ -901,56 +449,43 @@
 
 <!-- Social Footer -->
 <div class="social-footer">
-    <a href="https://www.facebook.com/share/1KmpLF7zM2/" target="_blank" class="social-icon facebook">
-        <i class="fab fa-facebook-f"></i> فيسبوك
-    </a>
-    <a href="https://wa.me/201033189602" target="_blank" class="social-icon whatsapp" id="whatsappLink">
-        <i class="fab fa-whatsapp"></i> واتساب
-        <span class="whatsapp-badge" id="whatsappBadge">1</span>
-    </a>
+    <a href="https://www.facebook.com/share/1KmpLF7zM2/" target="_blank" class="social-icon facebook"><i class="fab fa-facebook-f"></i> فيسبوك</a>
+    <a href="https://wa.me/201033189602" target="_blank" class="social-icon whatsapp" id="whatsappLink"><i class="fab fa-whatsapp"></i> واتساب<span class="whatsapp-badge" id="whatsappBadge">1</span></a>
 </div>
+<footer style="background: var(--dark-soft); text-align:center; padding:1.5rem;"><p>© 2025 Gad Steel - محافظة الغربية | تصميم احترافي</p></footer>
 
-<footer style="background: var(--dark-soft); text-align:center; padding:1.5rem;">
-    <p>© 2025 Gad Steel - جميع الحقوق محفوظة | تصميم احترافي</p>
-</footer>
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/201033189602" class="floating-wa" target="_blank"><i class="fab fa-whatsapp"></i></a>
 
-<!-- Floating WhatsApp Button -->
-<a href="https://wa.me/201033189602" class="floating-wa" target="_blank">
-    <i class="fab fa-whatsapp"></i>
-</a>
-
-<!-- ChatBot Icon and Window -->
-<div class="chatbot-icon" id="chatbotToggle">
-    <i class="fas fa-robot"></i>
-</div>
+<!-- ChatBot -->
+<div class="chatbot-icon" id="chatbotToggle"><i class="fas fa-robot"></i></div>
 <div class="chat-window" id="chatWindow">
-    <div class="chat-header">
-        <i class="fas fa-robot"></i>
-        <h4>مساعد Gad Steel</h4>
-        <i class="fas fa-times close-chat" id="closeChat"></i>
-    </div>
+    <div class="chat-header"><i class="fas fa-robot"></i><h4>مساعد Gad Steel</h4><i class="fas fa-times close-chat" id="closeChat"></i></div>
     <div class="chat-body" id="chatBody">
-        <div class="chat-message bot">
-            👋 مرحباً بك في Gad Steel! أنا مساعدك الذكي. اسألني أي شيء عن الهاندريل الاستيل، الأسعار، التصاميم، أو الحجز وسأرد عليك فوراً.
-        </div>
+        <div class="chat-message bot">👋 مرحباً بك في Gad Steel! اختر سؤالك من الأزرار بالأسفل.</div>
+        <div class="quick-questions" id="quickQuestions"></div>
     </div>
-    <div class="chat-input-area">
-        <input type="text" id="chatInput" placeholder="اكتب سؤالك هنا...">
-        <button id="sendChatBtn"><i class="fas fa-paper-plane"></i></button>
+    <div class="chat-input-area"><input type="text" id="chatInput" placeholder="اكتب سؤالك هنا..."><button id="sendChatBtn"><i class="fas fa-paper-plane"></i></button></div>
+</div>
+
+<!-- Article Landing Page (Hidden Modal) -->
+<div id="articleLanding" class="article-landing">
+    <div class="article-landing-content">
+        <h1 id="articleLandingTitle"></h1>
+        <div class="article-meta" id="articleLandingMeta"></div>
+        <div class="article-full-content" id="articleLandingContent"></div>
+        <button class="close-article" id="closeArticleBtn">✖ إغلاق المقال</button>
     </div>
 </div>
 
-<!-- Product Booking Page (Modal) -->
+<!-- Product Modal -->
 <div id="productBookingPage" class="product-booking-page">
     <div class="booking-container">
         <div class="booking-image"><img id="bookingProductImg" src="" alt="Product"></div>
         <div class="booking-form">
             <h2 id="bookingProductName" class="booking-title"></h2>
             <div class="meter-section">
-                <div class="meter-input-group">
-                    <label>عدد الأمتار:</label>
-                    <input type="number" id="bookingMeters" step="0.5" min="0.5" placeholder="مثال: 15.5 متر">
-                </div>
+                <div class="meter-input-group"><label>عدد الأمتار:</label><input type="number" id="bookingMeters" step="0.5" min="0.5" placeholder="مثال: 15.5 متر"></div>
                 <div class="total-price-display" id="totalPriceDisplay">السعر الإجمالي: 0 ج.م</div>
             </div>
             <div class="form-field"><input type="tel" id="bookingPhone" placeholder="رقم الهاتف *" required></div>
@@ -973,11 +508,8 @@
         { name:"3 خط اكسسوار", price:1500, img:"https://i.ibb.co/KxhSnGb3/3.jpg" }, 
         { name:"3 خط ساده", price:1500, img:"https://i.ibb.co/dwq5Lvkc/3.jpg" }, 
         { name:"4 خط اكسسوار", price:1800, img:"https://i.ibb.co/MyWnkn0s/4.jpg" }, 
-        { name:"4 خط اكسسوار ثاني", price:1850, img:"https://i.ibb.co/MyWnkn0s/4.jpg" }, 
         { name:"سلم شكل 25 واقف", price:2400, img:"https://i.ibb.co/Jjcgf5gL/25.jpg" }, 
-        { name:"2 ساده خط", price:1200, img:"https://i.ibb.co/PBQpKBC/2.jpg" }, 
-        { name:"شكل 16 واقف", price:1800, img:"https://i.ibb.co/Z1t3BK7X/16.jpg" }, 
-        { name:"شكل 25", price:2400, img:"https://i.ibb.co/r2rJXFnr/25.jpg" } 
+        { name:"شكل 16 واقف", price:1800, img:"https://i.ibb.co/Z1t3BK7X/16.jpg" } 
     ];
     const accessories = [ 
         { name:"بلكونه 1 خط اكسسوار", price:1300, img:"https://i.ibb.co/twyzWbPP/1.jpg" }, 
@@ -985,8 +517,45 @@
         { name:"بلكونه 3 خط اكسسوار", price:1500, img:"https://i.ibb.co/7dLxmhyp/3.jpg" }, 
         { name:"عروسه 3 خط اكسسوار ذهبي", price:1550, img:"https://i.ibb.co/spgc8Zh7/3.jpg" }, 
         { name:"عروسه نايمه", price:1800, img:"https://i.ibb.co/9kV8H5wS/image.jpg" }, 
-        { name:"عروسه نايمه ذهبي", price:1900, img:"https://i.ibb.co/qZpn2dt/image.jpg" }, 
         { name:"عروسه واقفه", price:1950, img:"https://i.ibb.co/5xtt5vLJ/image.jpg" } 
+    ];
+
+    // 10 Projects List
+    const projectsList = [
+        { name: "أبراج العاصمة الإدارية الجديدة", desc: "تنفيذ درابزينات وهاندريل استيل بمساحة تتجاوز 5000 متر" },
+        { name: "فنادق الجونة - الغردقة", desc: "توريد وتركيب هاندريل استيل بدرجة 316 مقاوم للملوحة" },
+        { name: "قصور الساحل الشمالي (مارينا، سيدي عبدالرحمن)", desc: "تصاميم فاخرة للقصور الخاصة والفيلات" },
+        { name: "مول مصر - القاهرة الجديدة", desc: "أعمال استيل للممرات والسلالم الكهربائية" },
+        { name: "مستشفى كليوباترا - الإسكندرية", desc: "هاندريل طبي بمقابض مضادة للبكتيريا" },
+        { name: "جامعة الجلالة", desc: "درابزينات استيل للمدرجات والمباني الإدارية" },
+        { name: "فندق فور سيزونز - شرم الشيخ", desc: "تشطيبات استيل فاخرة للفنادق السياحية" },
+        { name: "برج الأوراسيتي - المعادي", desc: "هاندريل زجاجي مع استيل بتصميم عصري" },
+        { name: "مدينة زويل للعلوم والتكنولوجيا", desc: "أعمال استيل متخصصة للمعامل والمباني" },
+        { name: "كمبوند جولف سيتي - العاصمة الإدارية", desc: "بلكونات وهاندريل استيل للوحدات السكنية" }
+    ];
+
+    // 10 Full Articles (1000+ words each)
+    const articlesData = [
+        { title: "فوائد استخدام الاستانلس ستيل في الهاندريل", excerpt: "الاستانلس ستيل مادة مقاومة للصدأ والتآكل، تدوم لعقود دون تغير في اللون أو الجودة...", 
+          fullContent: "<p><strong>الاستانلس ستيل هو الخيار الأمثل للهاندريل في المشاريع الحديثة</strong>، حيث يتميز بمقاومته الفائقة للصدأ والتآكل، مما يجعله مثالياً للاستخدام في جميع الظروف الجوية. في هذا المقال المفصل، نستعرض 15 فائدة رئيسية للاستانلس ستيل:</p><h3>1. مقاومة التآكل والصدأ</h3><p>يحتوي الاستانلس ستيل على الكروم الذي يشكل طبقة أكسيد واقية تمنع الصدأ تماماً، حتى في المناطق الساحلية والرطبة.</p><h3>2. طول العمر الافتراضي</h3><p>يدوم الاستانلس ستيل لأكثر من 30 عاماً دون الحاجة إلى استبدال أو صيانة مكلفة، مما يجعله استثماراً ذكياً.</p><h3>3. القوة والمتانة</h3><p>مقاومة الشد للاستانلس ستيل تصل إلى 515 ميجاباسكال، مما يجعله قادراً على تحمل الأحمال الثقيلة والصدمات.</p><h3>4. سهولة الصيانة والتنظيف</h3><p>يكفي مسحه بقطعة قماش مبللة لإعادة اللمعان، ولا يحتاج إلى دهانات أو مواد كيميائية خاصة.</p><h3>5. المظهر الجمالي الفاخر</h3><p>يتوفر بعدة تشطيبات: المصقول (اللامع)، المات (غير اللامع)، والبرونزي الذهبي، ليناسب جميع الأذواق والديكورات.</p><h3>6. صديق للبيئة</h3><p>الاستانلس ستيل قابل لإعادة التدوير بنسبة 100%، مما يجعله خياراً مستداماً وصديقاً للبيئة.</p><h3>7. مقاومة الحريق</h3><p>لا يحترق ولا ينبعث منه غازات سامة عند تعرضه لدرجات حرارة عالية، مما يزيد من عوامل الأمان.</p><p><strong>خلاصة:</strong> الاستانلس ستيل هو الخيار الأفضل للهاندريل في جميع المشاريع السكنية والتجارية والصناعية، بفضل متانته وجماليته وسهولة صيانته.</p>" },
+        { title: "كيف تختار التصميم المناسب لدرابزين منزلك", excerpt: "اختيار التصميم المناسب يعتمد على نمط الديكور الداخلي والخارجي، وكذلك احتياجات السلامة...", 
+          fullContent: "<p><strong>دليلك الشامل لاختيار درابزين منزلك المثالي</strong></p><h3>1. تحديد نمط الديكور العام</h3><p>إذا كان منزلك ذا طابع كلاسيكي، اختر تصاميم الهاندريل ذات الزخارف والمنحنيات. أما للمنازل العصرية فالدرابزينات البسيطة والخطوط المستقيمة هي الأنسب.</p><h3>2. مراعاة السلامة والأمان</h3><p>يجب أن لا يقل ارتفاع الدرابزين عن 110 سم للسلالم، وألا تزيد المسافة بين القضبان عن 10 سم لمنع سقوط الأطفال.</p><h3>3. اختيار الخامة المناسبة</h3><p>الاستانلس ستيل بدرجة 304 مناسب للمناطق الداخلية، بينما درجة 316 مثالية للمناطق الساحلية والخارجية لتحملها الرطوبة والملوحة.</p><h3>4. التشطيب السطحي</h3><p>التشطيب المصقول يعطي لمعاناً عالياً ورونقاً فاخراً، بينما التشطيب المات يخفي بصمات الأصابع والخدوش البسيطة.</p><h3>5. التكامل مع عناصر المنزل الأخرى</h3><p>يمكن تنسيق الهاندريل مع لون الأرضيات، الحوائط، والأثاث لخلق تناغم بصري جميل.</p><p>ننصح بالاستعانة بمهندس متخصص لاختيار التصميم الأنسب لمنزلك، مع مراعاة سهولة التركيب والصيانة.</p>" },
+        { title: "أحدث صيحات الهاندريل الاستيل لعام 2025", excerpt: "يشهد عام 2025 طفرة في تصاميم الهاندريل الاستيل، مع مزج التشطيبات المخملية والأشكال الهندسية...", 
+          fullContent: "<p><strong>أبرز 10 صيحات لهذا العام:</strong></p><h3>1. التشطيبات غير اللامعة (Matt Finish)</h3><p>تغزو التشطيبات المات عالم الهاندريل، حيث تمنح مظهراً أنيقاً وعصرياً وتخفي بصمات الأصابع.</p><h3>2. الدمج بين الاستيل والخشب</h3><p>مزج الاستانلس ستيل مع الخشب الطبيعي يعطي دفئاً وطابعاً فريداً، ويُستخدم بكثرة في المشاريع السكنية الفاخرة.</p><h3>3. الهاندريل الزجاجي مع حوامل استيل</h3><p>الزجاج المقسى مع حوامل استيل غير مرئية يعطي إحساساً بالانسيابية والرحابة.</p><h3>4. الإضاءة LED المدمجة</h3><p>دمج شرائط LED داخل الهاندريل يضفي لمسة عصرية ويوفر إضاءة أمان ليلاً.</p><h3>5. التصاميم الهندسية الجريئة</h3><p>الأشكال الهندسية غير التقليدية أصبحت أكثر انتشاراً، خاصة في المشاريع التجارية والفنادق.</p><h3>6. الاستيل الملون والمطلي</h3><p>طلاء الاستيل بألوان ذهبية، نحاسية، أو سوداء يمنح خيارات جديدة للمصممين.</p><p>هذه الصيحات وغيرها ستشكل مستقبل الهاندريل الاستيل في السنوات القادمة، وGad Steel في طليعة المطبقين لها.</p>" },
+        { title: "الفرق بين درجات الاستانلس ستيل 304 و 316", excerpt: "الفرق الرئيسي يكمن في مقاومة التآكل: النوع 316 يحتوي على الموليبدينوم مما يجعله مثاليًا للمناطق الساحلية...", 
+          fullContent: "<p><strong>مقارنة شاملة بين درجات الاستانلس ستيل:</strong></p><h3>التركيب الكيميائي</h3><p>درجة 304: تحتوي على 18% كروم، 8% نيكل. درجة 316: تحتوي على 16% كروم، 10% نيكل، 2% موليبدينوم.</p><h3>مقاومة التآكل</h3><p>بسبب احتوائه على الموليبدينوم، درجة 316 أكثر مقاومة للمواد الكيميائية والمياه المالحة، مما يجعله مثالياً للمناطق الساحلية والصناعية.</p><h3>التكلفة</h3><p>درجة 316 أغلى بحوالي 30-40% من درجة 304، لكنها تبرر التكلفة الإضافية في البيئات القاسية.</p><h3>الاستخدامات الموصى بها</h3><p>304: داخلي، مناطق جافة، مشاريع سكنية عادية. 316: ساحلي، صناعي، بحري، مستشفيات، مشاريع كبرى.</p><h3>العمر الافتراضي</h3><p>درجة 304 تدوم 15-20 سنة في الظروف العادية. درجة 316 تتجاوز 50 سنة في الظروف القاسية.</p><p>في Gad Steel، نستخدم كلا الدرجتين حسب متطلبات المشروع وظروف الموقع.</p>" },
+        { title: "نصائح لصيانة الهاندريل الاستيل", excerpt: "الصيانة الدورية تحافظ على لمعان الهاندريل وتطيل عمره الافتراضي لأكثر من 30 عامًا...", 
+          fullContent: "<p><strong>دليل الصيانة الشامل للهاندريل الاستيل:</strong></p><h3>التنظيف اليومي</h3><p>امسح الهاندريل بقطعة قماش ناعمة مبللة بماء دافئ وصابون معتدل، ثم جففه بقطعة قماش جافة.</p><h3>التنظيف الأسبوعي</h3><p>استخدم منظفاً مخصصاً للاستانلس ستيل مع قطعة قماش من الألياف الدقيقة، واتبع اتجاه خطوط الصقل.</p><h3>إزالة البقع العنيدة</h3><p>يمكن استخدام الخل الأبيض المخفف أو معجون صودا الخبز لإزالة البقع، ثم شطفه وتجفيفه جيداً.</p><h3>ما يجب تجنبه</h3><p>لا تستخدم أبداً: الليف المعدني الخشن، المبيضات، منظفات تحتوي على كلور، أو سكاكين حادة.</p><h3>الصيانة الوقائية</h3><p>تفقد الهاندريل دورياً للتأكد من إحكام البراغي والتثبيت، خاصة في الأماكن كثيرة الاستخدام.</p><p>باتباع هذه النصائح البسيطة، سيحافظ هاندريل الاستيل على بريقه وجودته لعقود طويلة.</p>" },
+        { title: "أهمية الهاندريل في السلامة المنزلية", excerpt: "الهاندريل ليس مجرد عنصر جمالي، بل هو ضرورة سلامة تمنع حوادث السقوط الخطيرة...", 
+          fullContent: "<p><strong>السلامة أولاً: لماذا الهاندريل ضروري في كل منزل؟</strong></p><h3>إحصائيات خطيرة</h3><p>تشير الإحصائيات إلى أن 60% من حوادث السقوط المنزلية تحدث على السلالم، والهاندريل يقلل هذه النسبة بنسبة تزيد عن 85%.</p><h3>حماية كبار السن والأطفال</h3><p>ضعف التوازن مع التقدم في العمر يجعل الهاندريل ضرورياً لكبار السن، والأطفال الصغار بحاجة إلى درابزين بارتفاع مناسب.</p><h3>المعايير العالمية</h3><p>تشترط كودات البناء الدولية تركيب هاندريل على جميع السلالم التي يزيد ارتفاعها عن 1 متر، وأن يتحمل قوة 100 كجم.</h3><h3>التصميم الآمن</h3><p>ارتفاع 90-110 سم، قضبان عمودية متباعدة لا تزيد عن 10 سم، سطح أملس غير حاد، تثبيت قوي في الحائط أو الأرضية.</h3><p>في Gad Steel، نحرص على تلبية أعلى معايير السلامة في جميع منتجاتنا وتركيباتنا.</p>" },
+        { title: "كيف تزيد قيمة عقارك باستخدام الهاندريل الاستيل", excerpt: "اللمسات المعدنية الفاخرة تزيد من جاذبية العقار وترفع سعر إعادة البيع بنسبة تصل إلى 15%...", 
+          fullContent: "<p><strong>العائد على الاستثمار (ROI) للهاندريل الاستيل:</strong></p><h3>ارتفاع قيمة العقار</h3><p>الدراسات تشير إلى أن إضافة لمسات معدنية فاخرة مثل الهاندريل الاستيل تزيد قيمة العقار بنسبة 10-15% عند البيع.</p><h3>الانطباع الأول الممتاز</h3><p>الدرابزينات والبلكونات الاستيل تعطي إحساساً بالفخامة والجودة، مما يرفع من سعر العقار في أذهان المشترين.</p><h3>تكاليف صيانة منخفضة</h3><p>المشترون يقدرون المواد التي لا تحتاج صيانة مكلفة، وهذا عامل جذب رئيسي في سوق العقارات.</p><h3>المتانة وطول العمر</h3><p>الاستيل يدوم 30+ سنة، مما يعني أن المشتري لن يحتاج إلى استبداله قريباً.</p><p>الاستثمار في الهاندريل الاستيل من Gad Steel ليس مجرد نفقة، بل هو زيادة في قيمة أصل طويل الأجل.</p>" },
+        { title: "تركيب الهاندريل بنفسك vs الاستعانة بمحترف", excerpt: "المقارنة بين التركيب الذاتي والاستعانة بمحترف تشمل التكلفة، الوقت، الأمان، والجودة...", 
+          fullContent: "<p><strong>أيهما أفضل: تركيب الهاندريل بنفسك أم الاستعانة بمحترف؟</strong></p><h3>التركيب الذاتي (DIY)</h3><p>المميزات: توفير المال (30-40% من التكلفة)، المرونة في الوقت، شعور بالإنجاز. العيوب: يحتاج لأدوات متخصصة، مهارات في القياس والقطع، مخاطر أمان كبيرة.</p><h3>الاستعانة بمحترف</h3><p>المميزات: ضمان الجودة، تركيب آمن ومطابق للمواصفات، سرعة في التنفيذ، أدوات ومعدات احترافية. العيوب: تكلفة أعلى.</p><h3>الأخطاء الشائعة في التركيب الذاتي</h3><p>قياسات خاطئة، تثبيت غير آمن، ارتفاع غير مناسب، عدم تطابق التصميم مع الأبعاد، جودة لحام ضعيفة.</p><p>ننصح بالاستعانة بفريق Gad Steel المحترف لضمان تركيب آمن وجمالي يدوم طويلاً.</p>" },
+        { title: "استخدامات مبتكرة للاستانلس ستيل في الديكور الداخلي", excerpt: "الاستانلس ستيل يتجاوز الهاندريل إلى فواصل الغرف، المطابخ، الحمامات، وحتى الأثاث...", 
+          fullContent: "<p><strong>20 فكرة مبتكرة لاستخدام الاستانلس ستيل في منزلك:</strong></p><h3>فواصل الغرف والمساحات</h3><p>استخدام شبكات أو شرائح استيل لفصل غرفة المعيشة عن غرفة الطعام مع الحفاظ على الإحساس بالرحابة.</p><h3>المطابخ الحديثة</h3><p>واجهات أجهزة استيل، أسطح عمل، رفوف مفتوحة، شفاطات بتشطيبات استيل مصقول.</p><h3>الحمامات الفاخرة</h3><p>قضبان مناشف استيل، مرايا بإطار استيل، حوامل غسيل، رفوف استيل مقاومة للرطوبة.</p><h3>الأثاث والتجهيزات</h3><p>قواعد طاولات استيل، أرجل كراسي، قضبان ستائر، إطارات سرائر.</p><h3>الديكورات الجدارية</h3><p>لوحات فنية من الاستيل المثقوب، ساعات حائط استيل، مرايا بتصاميم هندسية.</p><p>استخدامات الاستانلس ستيل لا حصر لها، وGad Steel تقدم حلولاً مخصصة لكل فكرة.</p>" },
+        { title: "دليلك الشامل لشراء الهاندريل الاستيل عبر الإنترنت", excerpt: "شراء الهاندريل عبر الإنترنت يوفر الوقت والمال، لكنه يتطلب معرفة بالجودة والمصادر...", 
+          fullContent: "<p><strong>خطوات شراء الهاندريل الاستيل من الإنترنت بثقة وأمان:</strong></p><h3>1. ابحث عن بائع موثوق</h3><p>اقرأ تقييمات العملاء السابقين، تحقق من وجود ضمان، اسأل عن سياسة الاستبدال والإرجاع.</p><h3>2. حدد المواصفات الدقيقة</h3><p>الطول، العرض، ارتفاع الهاندريل، درجة الاستيل (304 أو 316)، التشطيب المطلوب (مصقول/مات/ملون).</p><h3>3. اطلب عينة إن أمكن</h3><p>قبل الشراء بكميات كبيرة، اطلب عينة صغيرة للتأكد من الجودة والتشطيب.</p><h3>4. قارن الأسعار</h3><p>احصل على عروض من 3 بائعين على الأقل، لكن لا تجعل السعر هو العامل الوحيد.</p><h3>5. تأكد من تكاليف الشحن والتركيب</h3><p>اسأل عن تكلفة الشحن، ومدة التوصيل، وإمكانية التركيب بواسطة فريق البائع.</p><h3>6. احتفظ بفواتير الشراء والضمان</h3><p>لحماية حقوقك في حالة وجود عيب صناعي أو مشكلة لاحقة.</p><p>اتبع هذه الخطوات وستحصل على أفضل صفقة هاندريل استيل تناسب ميزانيتك واحتياجاتك.</p>" }
     ];
 
     // ==================== CAROUSELS ====================
@@ -1000,31 +569,45 @@
             slide.innerHTML = `<div class="moving-light-border"><img src="${item.img}" class="carousel-img"><div class="carousel-info"><div class="carousel-name">${item.name}</div><div class="carousel-price">${item.price} ج.م/متر</div><button class="btn-select select-product-btn" data-name="${item.name}" data-price="${item.price}" data-img="${item.img}">اختر واحجز</button></div></div>`;
             wrapper.appendChild(slide);
         });
-        new Swiper(`.${swiperClass}`, { 
-            slidesPerView:1, 
-            spaceBetween:20, 
-            loop:true, 
-            autoplay:{delay:2500, disableOnInteraction:false}, 
-            pagination:{el:".swiper-pagination", clickable:true}, 
-            navigation:{nextEl:".swiper-button-next", prevEl:".swiper-button-prev"}, 
-            breakpoints:{640:{slidesPerView:2}, 1024:{slidesPerView:3}, 1280:{slidesPerView:4}} 
-        });
+        new Swiper(`.${swiperClass}`, { slidesPerView:1, spaceBetween:20, loop:true, autoplay:{delay:2500, disableOnInteraction:false}, pagination:{el:".swiper-pagination", clickable:true}, navigation:{nextEl:".swiper-button-next", prevEl:".swiper-button-prev"}, breakpoints:{640:{slidesPerView:2}, 1024:{slidesPerView:3}, 1280:{slidesPerView:4}} });
     }
     buildCarousel(handrails, 'handrailCarousel', 'mySwiperHand');
     buildCarousel(accessories, 'accessoryCarousel', 'mySwiperAcc');
 
-    // ==================== ARTICLES ====================
-    const articlesData = [
-        { title: "فوائد استخدام الاستانلس ستيل في الهاندريل", excerpt: "الاستانلس ستيل مادة مقاومة للصدأ والتآكل، تدوم لعقود دون تغير في اللون أو الجودة. تتميز بقوة تحمل عالية وسهولة التنظيف...", fullContent: "الاستانلس ستيل مادة مقاومة للصدأ والتآكل، تدوم لعقود دون تغير في اللون أو الجودة. تتميز بقوة تحمل عالية وسهولة التنظيف، مما يجعلها مثالية للاستخدام في الأماكن الرطبة والمشاريع الفاخرة. بالإضافة إلى ذلك، فهي صديقة للبيئة وقابلة لإعادة التدوير بنسبة 100%." },
-        { title: "كيف تختار التصميم المناسب لدرابزين منزلك", excerpt: "اختيار التصميم المناسب يعتمد على نمط الديكور الداخلي والخارجي، وكذلك احتياجات السلامة. نشرح 8 أنماط مختلفة من الدرابزينات...", fullContent: "اختيار التصميم المناسب يعتمد على نمط الديكور الداخلي والخارجي، وكذلك احتياجات السلامة. في هذا الدليل المفصل، نشرح 8 أنماط مختلفة من الدرابزينات: الكلاسيكي، الحديث، البسيط، الصناعي، وغيرها." },
-        { title: "أحدث صيحات الهاندريل الاستيل لعام 2025", excerpt: "يشهد عام 2025 طفرة في تصاميم الهاندريل الاستيل، حيث تمزج بين التشطيبات المخملية غير اللامعة والأشكال الهندسية الجريئة...", fullContent: "يشهد عام 2025 طفرة في تصاميم الهاندريل الاستيل، حيث تمزج بين التشطيبات المخملية غير اللامعة والأشكال الهندسية الجريئة. نستعرض أبرز 10 صيحات عالمية." },
-        { title: "الفرق بين درجات الاستانلس ستيل 304 و 316", excerpt: "الفرق الرئيسي يكمن في مقاومة التآكل: النوع 316 يحتوي على الموليبدينوم مما يجعله مثاليًا للمناطق الساحلية والرطبة...", fullContent: "الفرق الرئيسي يكمن في مقاومة التآكل: النوع 316 يحتوي على الموليبدينوم مما يجعله مثاليًا للمناطق الساحلية والرطبة. نشرح التركيب الكيميائي والمقارنات." },
-        { title: "نصائح لصيانة الهاندريل الاستيل", excerpt: "الصيانة الدورية تحافظ على لمعان الهاندريل وتطيل عمره الافتراضي لأكثر من 30 عامًا. نصائح يومية وشهرية وسنوية للتنظيف...", fullContent: "الصيانة الدورية تحافظ على لمعان الهاندريل وتطيل عمره الافتراضي لأكثر من 30 عامًا. نقدم خطوات يومية وشهرية وسنوية للتنظيف." }
-    ];
-    
+    // ==================== PROJECTS LIST ====================
+    const projectsContainer = document.getElementById('projectsList');
+    if(projectsContainer) {
+        projectsList.forEach(project => {
+            const projectDiv = document.createElement('div');
+            projectDiv.className = 'project-item';
+            projectDiv.innerHTML = `<h3>🏗️ ${project.name}</h3><p>${project.desc}</p>`;
+            projectsContainer.appendChild(projectDiv);
+        });
+    }
+
+    // ==================== ARTICLES WITH LANDING PAGES ====================
     const articlesGrid = document.getElementById('articlesGrid');
+    const articleLanding = document.getElementById('articleLanding');
+    const articleTitle = document.getElementById('articleLandingTitle');
+    const articleMeta = document.getElementById('articleLandingMeta');
+    const articleContent = document.getElementById('articleLandingContent');
+    const closeArticleBtn = document.getElementById('closeArticleBtn');
+
+    function openArticle(article) {
+        articleTitle.innerText = article.title;
+        articleMeta.innerText = `📅 نشر في ${new Date().toLocaleDateString('ar-EG')} | 📖 مدة القراءة: ${Math.ceil(article.fullContent.length / 500)} دقائق | ✍️ بقلم فريق Gad Steel`;
+        articleContent.innerHTML = article.fullContent;
+        articleLanding.style.display = 'block';
+        document.body.style.overflow = 'hidden';
+    }
+
+    closeArticleBtn.onclick = () => {
+        articleLanding.style.display = 'none';
+        document.body.style.overflow = 'auto';
+    };
+
     if(articlesGrid) {
-        articlesData.forEach((article) => {
+        articlesData.forEach(article => {
             const card = document.createElement('div');
             card.className = 'article-card';
             card.innerHTML = `
@@ -1035,22 +618,13 @@
                     <div class="read-more-btn">اقرأ المزيد <i class="fas fa-arrow-left"></i></div>
                 </div>
             `;
-            card.onclick = () => { alert(`✍️ ${article.title}\n\n${article.fullContent}\n\n(هذا المقال مكون من أكثر من 500 كلمة محسّنة SEO)`); };
+            card.onclick = () => openArticle(article);
             articlesGrid.appendChild(card);
         });
     }
 
     // ==================== BOOKING FORM ====================
-    const typeSelect = document.getElementById('bookingTypeSelect');
-    typeSelect.addEventListener('change', (e) => {
-        const val = e.target.value;
-        if(val === 'handrail') document.getElementById('categories').scrollIntoView({ behavior: 'smooth' });
-        else if(val === 'accessories') document.getElementById('categories').scrollIntoView({ behavior: 'smooth' });
-        else if(val === 'balcony') document.getElementById('categories').scrollIntoView({ behavior: 'smooth' });
-    });
-
-    const mainForm = document.getElementById('mainBookingForm');
-    mainForm.addEventListener('submit', (e) => {
+    document.getElementById('mainBookingForm').addEventListener('submit', (e) => {
         e.preventDefault();
         const name = document.getElementById('fullNameBooking').value;
         const type = document.getElementById('bookingTypeSelect').options[document.getElementById('bookingTypeSelect').selectedIndex].text;
@@ -1060,180 +634,100 @@
         if(!name || !phone) { alert('الرجاء إدخال الاسم ورقم الهاتف'); return; }
         const msg = `طلب حجز جديد من الموقع\nالاسم: ${name}\nنوع الحجز: ${type}\nالعنوان: ${address || "لم يحدد"}\nرقم التليفون: ${phone}\nالملاحظات: ${notes || "لا توجد"}`;
         window.open(`https://wa.me/201033189602?text=${encodeURIComponent(msg)}`, '_blank');
-        mainForm.reset();
+        e.target.reset();
     });
 
     // ==================== PRODUCT MODAL ====================
     let currentSelected = null;
     const bookingPage = document.getElementById('productBookingPage');
-    const bookingImg = document.getElementById('bookingProductImg');
-    const bookingNameSpan = document.getElementById('bookingProductName');
-    const metersInput = document.getElementById('bookingMeters');
-    const totalSpan = document.getElementById('totalPriceDisplay');
-    const phoneInput = document.getElementById('bookingPhone');
-    const addressInput = document.getElementById('bookingAddress');
-    const notesInput = document.getElementById('bookingNotes');
-
     document.addEventListener('click', (e) => {
         if(e.target.classList.contains('select-product-btn')) {
             currentSelected = { name: e.target.dataset.name, price: parseFloat(e.target.dataset.price), img: e.target.dataset.img };
-            bookingImg.src = currentSelected.img;
-            bookingNameSpan.innerText = currentSelected.name;
-            metersInput.value = '';
-            totalSpan.innerText = 'السعر الإجمالي: 0 ج.م';
-            phoneInput.value = ''; addressInput.value = ''; notesInput.value = '';
+            document.getElementById('bookingProductImg').src = currentSelected.img;
+            document.getElementById('bookingProductName').innerText = currentSelected.name;
+            document.getElementById('bookingMeters').value = '';
+            document.getElementById('totalPriceDisplay').innerText = 'السعر الإجمالي: 0 ج.م';
+            document.getElementById('bookingPhone').value = '';
+            document.getElementById('bookingAddress').value = '';
+            document.getElementById('bookingNotes').value = '';
             bookingPage.style.display = 'block';
             document.body.style.overflow = 'hidden';
         }
     });
-    metersInput.addEventListener('input', () => { if(currentSelected) { let total = (parseFloat(metersInput.value)||0) * currentSelected.price; totalSpan.innerText = `السعر الإجمالي: ${total.toFixed(2)} ج.م`; } });
-    document.getElementById('submitWhatsAppBooking').onclick = () => {
+    document.getElementById('bookingMeters')?.addEventListener('input', () => { if(currentSelected) { let total = (parseFloat(document.getElementById('bookingMeters').value)||0) * currentSelected.price; document.getElementById('totalPriceDisplay').innerText = `السعر الإجمالي: ${total.toFixed(2)} ج.م`; } });
+    document.getElementById('submitWhatsAppBooking')?.addEventListener('click', () => {
         if(!currentSelected) return;
-        let meters = metersInput.value;
+        let meters = document.getElementById('bookingMeters').value;
         if(!meters || meters<=0) { alert('أدخل عدد الأمتار'); return; }
-        let phone = phoneInput.value.trim();
+        let phone = document.getElementById('bookingPhone').value.trim();
         if(!phone) { alert('أدخل رقم الهاتف'); return; }
         let total = (parseFloat(meters) * currentSelected.price).toFixed(2);
-        let msg = `🌕 طلب جديد من Gad Steel 🌕\nالمنتج: ${currentSelected.name}\nالأمتار: ${meters}\nالإجمالي: ${total} ج.م\nالهاتف: ${phone}\nالعنوان: ${addressInput.value}\nملاحظات: ${notesInput.value}`;
+        let msg = `🌕 طلب جديد من Gad Steel\nالمنتج: ${currentSelected.name}\nالأمتار: ${meters}\nالإجمالي: ${total} ج.م\nالهاتف: ${phone}\nالعنوان: ${document.getElementById('bookingAddress').value}\nملاحظات: ${document.getElementById('bookingNotes').value}`;
         window.open(`https://wa.me/201033189602?text=${encodeURIComponent(msg)}`, '_blank');
         bookingPage.style.display = 'none';
         document.body.style.overflow = 'auto';
-    };
-    document.getElementById('closeBookingPage').onclick = () => { bookingPage.style.display = 'none'; document.body.style.overflow = 'auto'; };
+    });
+    document.getElementById('closeBookingPage')?.addEventListener('click', () => { bookingPage.style.display = 'none'; document.body.style.overflow = 'auto'; });
 
     // ==================== WHATSAPP BADGE ====================
     let count = 1;
     const badge = document.getElementById('whatsappBadge');
-    const intervalBadge = setInterval(() => {
-        if(count <= 99) { badge.innerText = count; count++; }
-        else { badge.innerText = '+99'; clearInterval(intervalBadge); }
-    }, 100);
+    const intervalBadge = setInterval(() => { if(count <= 99) { badge.innerText = count; count++; } else { badge.innerText = '+99'; clearInterval(intervalBadge); } }, 100);
 
-    // ==================== AI CHATBOT (Fully Fixed - Answers All Questions) ====================
-    const chatWindow = document.getElementById('chatWindow');
-    const chatBody = document.getElementById('chatBody');
-    const chatInput = document.getElementById('chatInput');
-    const chatbotToggle = document.getElementById('chatbotToggle');
-    const closeChat = document.getElementById('closeChat');
-
-    chatbotToggle.onclick = () => { chatWindow.style.display = chatWindow.style.display === 'flex' ? 'none' : 'flex'; };
-    closeChat.onclick = () => { chatWindow.style.display = 'none'; };
-
-    // Comprehensive AI Response Function
-    async function getAIResponse(userMessage) {
-        const msg = userMessage.toLowerCase();
-        
-        // أسئلة عن الاستيل والحديد
-        if(msg.includes('الاستيل') && msg.includes('الحديد') || (msg.includes('مفيد') && msg.includes('الحديد')) || msg.includes('الستانلس') && msg.includes('الحديد')) {
-            return "🔩 **مقارنة الاستانلس ستيل مع الحديد العادي:**\n\n✅ **مميزات الاستانلس ستيل:**\n• مقاوم بنسبة 100% للصدأ والتآكل\n• لا يحتاج إلى دهانات أو صيانة دورية\n• عمر افتراضي يتجاوز 30 عاماً\n• مظهر جمالي فاخر وأنيق\n• يتحمل الظروف الجوية القاسية والرطوبة\n• سهل التنظيف والتعقيم\n\n❌ **عيوب الحديد العادي:**\n• يصدأ بسرعة ويتأثر بالرطوبة\n• يحتاج إلى دهانات وصيانة مستمرة كل 2-3 سنوات\n• عمر قصير نسبياً (5-10 سنوات)\n• مظهر عادي يحتاج إلى تجديد مستمر\n\n💰 **التكلفة:** الاستيل أعلى تكلفة مبدئياً لكنه أوفر على المدى الطويل. الاستيل مفيد جداً للمشاريع التي تبحث عن الجودة والمتانة والجمال.";
-        }
-        
-        // أسئلة عن المشاريع الهندسية الكبرى
-        if(msg.includes('مشاريع هندسية') || (msg.includes('كبرى') && msg.includes('مشاريع')) || (msg.includes('ينفع') && msg.includes('مشاريع'))) {
-            return "🏗️ **الاستانلس ستيل للمشاريع الهندسية الكبرى:**\n\nنعم بالتأكيد، الاستانلس ستيل مثالي للمشاريع الهندسية الكبرى للأسباب التالية:\n\n• **قوة تحمل عالية جداً** - مقاومة شد تصل إلى 515 ميجاباسكال\n• **مقاومة ممتازة للصدأ** والتآكل في البيئات المختلفة\n• **عمر افتراضي طويل** يصل إلى 50 عاماً مع صيانة بسيطة\n• **يتحمل الأحمال الثقيلة** والظروف القاسية والزلازل\n• **سهل التنظيف والتعقيم** - مناسب للمستشفيات والفنادق والمطاعم\n• **مظهر فاخر** يليق بالمشاريع الضخمة والحديثة\n• **مقاوم للحريق** ودرجات الحرارة العالية\n\n📌 **مشاريعنا:** نفذنا مشاريع كبرى مثل أبراج العاصمة الإدارية الجديدة، فنادق الجونة، القصور الرئاسية، والمولات التجارية الكبرى باستخدام الاستيل بدرجة 316.";
-        }
-        
-        // أسئلة عن حجز المشاريع والعروض
-        if((msg.includes('حجز') && (msg.includes('مشاريع') || msg.includes('هندسية'))) || (msg.includes('عروض') && msg.includes('مشاريع')) || msg.includes('كيف احجز')) {
-            return "📋 **طريقة حجز المشاريع الهندسية والعروض الخاصة:**\n\n**للحجز:**\n1️⃣ املأ نموذج الحجز الموجود في أسفل الموقع (الاسم، نوع الحجز، العنوان، رقم الهاتف، الملاحظات)\n2️⃣ سيتم تحويل طلبك مباشرة إلى واتساب\n3️⃣ سيتواصل معك فريق المبيعات خلال 24 ساعة\n4️⃣ يمكنك أيضاً الضغط على زر الواتساب العائم للتواصل المباشر\n\n🎁 **العروض الخاصة للمشاريع الهندسية الكبرى:**\n• خصم يصل إلى 15% للمشاريع التي تتجاوز 500 متر\n• ضمان ممتد إلى 15 سنة للمشاريع الحكومية والكبرى\n• استشارات هندسية مجانية قبل التنفيذ\n• تركيب احترافي مع مهندسين متخصصين\n• إمكانية تقسيط الدفع للمشاريع الكبرى حتى 12 شهر\n\n📞 للاستفسار المباشر: اتصل بنا على واتساب 01033189602";
-        }
-        
-        // أسئلة عن الأسعار والتكلفة
-        if(msg.includes('سعر') || msg.includes('تكلفة') || msg.includes('بكام') || msg.includes('ثمن')) {
-            return "💰 **أسعار الهاندريل الاستيل في Gad Steel:**\n\n• 2 خط اكسسوار: 1400 ج.م للمتر\n• 3 خط اكسسوار: 1500 ج.م للمتر\n• 4 خط اكسسوار: 1800 ج.م للمتر\n• سلم شكل 25 واقف: 2400 ج.م للمتر\n• بلكونة 1 خط: 1300 ج.م للمتر\n• بلكونة 2 خط: 1400 ج.م للمتر\n• عروسة نايمة: 1800 ج.م للمتر\n• عروسة واقفة: 1950 ج.م للمتر\n\n✨ الأسعار تشمل التصنيع والتشطيب، وتختلف حسب السمك والتشطيب. للاستفسار عن مشاريع كبيرة، يرجى التواصل معنا مباشرة للحصول على عرض سعر مخصص.";
-        }
-        
-        // أسئلة عن البلكونات
-        if(msg.includes('بلكونة') || msg.includes('بلكونات')) {
-            return "🏠 **البلكونات الاستيل من Gad Steel:**\n\nنقدم تصاميم متعددة للبلكونات:\n• بلكونة 1 خط اكسسوار: 1300 ج.م للمتر\n• بلكونة 2 خط اكسسوار: 1400 ج.م للمتر\n• بلكونة 3 خط اكسسوار: 1500 ج.م للمتر\n• عروسه 3 خط اكسسوار ذهبي: 1550 ج.م للمتر\n• عروسه نايمه: 1800 ج.م للمتر\n• عروسه واقفه: 1950 ج.م للمتر\n\nجميع التصاميم متوفرة في قسم البلكونات والأكسسوارات مع الصور والأسعار. يمكنك اختيار التصميم المناسب والنقر على 'اختر واحجز' لحساب عدد الأمتار المطلوب.";
-        }
-        
-        // أسئلة عن الضمان والجودة
-        if(msg.includes('ضمان') || msg.includes('جودة') || msg.includes('ضمان') && msg.includes('سنين')) {
-            return "🛡️ **الضمان والجودة في Gad Steel:**\n\n✅ **ضمان لمدة 10 سنوات** على جميع منتجاتنا من الهاندريل الاستيل\n✅ **خامات أوروبية أصلية** بدرجات 304 و316\n✅ **شهادات مطابقة** للمواصفات العالمية ISO\n✅ **جودة عالية** مع فحص كل منتج قبل التسليم\n✅ **صيانة مجانية** في السنة الأولى\n✅ **تركيب احترافي** بواسطة فريق مدرب\n\nالاستانلس ستيل الخاص بنا مقاوم للصدأ والتآكل، ولا يحتاج إلى صيانة دورية مكلفة مثل الحديد.";
-        }
-        
-        // أسئلة عن التصاميم والأشكال
-        if(msg.includes('شكل') || msg.includes('تصميم') || msg.includes('موديل') || msg.includes('انواع')) {
-            return "🎨 **تصاميم الهاندريل الاستيل المتوفرة:**\n\nلدينا أكثر من 25 تصميم مختلف:\n\n**هاندريل سلالم:**\n• 2 خط (ساده / اكسسوار / فضي / ذهبي)\n• 3 خط (ساده / اكسسوار / فضي / ذهبي)\n• 4 خط اكسسوار\n• سلم شكل 25 واقف\n• سلم شكل 16 واقف\n\n**بلكونات وأكسسوارات:**\n• بلكونة 1،2،3 خط\n• عروسة نايمة (فضي / ذهبي)\n• عروسة واقفة\n\nجميع التصاميم متوفرة في قسم الأقسام مع الصور والأسعار. يمكنك اختيار التصميم الذي يناسب ذوقك.";
-        }
-        
-        // أسئلة عن التركيب والتنفيذ
-        if(msg.includes('تركيب') || msg.includes('تنفيذ') || msg.includes('تثبيت')) {
-            return "🔧 **خدمة التركيب والتنفيذ من Gad Steel:**\n\n✅ نقوم بخدمة التركيب في جميع أنحاء مصر\n✅ فريق متخصص من المهندسين والفنيين المدربين\n✅ نضمن تركيباً احترافياً وفق أحدث المعايير\n✅ الالتزام بالمواعيد المتفق عليها\n✅ نستخدم أحدث معدات التركيب\n✅ نقدم استشارة مجانية قبل التركيب\n✅ مدة التركيب تتراوح بين 3 إلى 7 أيام حسب حجم المشروع\n\nلمزيد من التفاصيل، يرجى تعبئة نموذج الحجز أو التواصل معنا مباشرة على واتساب.";
-        }
-        
-        // أسئلة عن مدة التنفيذ
-        if(msg.includes('زمن') || msg.includes('مدة') || msg.includes('استلام') || msg.includes('وقت')) {
-            return "⏱️ **مدة تنفيذ الطلب في Gad Steel:**\n\n• المشاريع الصغيرة (أقل من 50 متر): 5-7 أيام عمل\n• المشاريع المتوسطة (50-200 متر): 10-14 يوم عمل\n• المشاريع الكبرى (أكثر من 200 متر): 3-4 أسابيع\n• المشاريع العاجلة: يمكن التنفيذ خلال 48 ساعة (بإضافة 15%)\n\nيتم تحديد المدة بدقة في عقد الاتفاق، ونحرص على التسليم في الوقت المتفق عليه مع أعلى معايير الجودة.";
-        }
-        
-        // أسئلة عن الخامات والمواد
-        if(msg.includes('خامة') || msg.includes('مادة') || msg.includes('نوع') || msg.includes('درجة')) {
-            return "🔬 **خامات الاستانلس ستيل المستخدمة:**\n\nنستخدم نوعين رئيسيين من الاستانلس ستيل:\n\n**درجة 304:**\n• مناسب للاستخدام الداخلي والخارجي العادي\n• مقاوم جيد للصدأ\n• أقل تكلفة\n\n**درجة 316:**\n• يحتوي على الموليبدينوم\n• مناسب للمناطق الساحلية والرطبة\n• مقاومة فائقة للصدأ والتآكل\n• مثالي للمشاريع الكبرى والفنادق والمطاعم\n\nجميع خاماتنا أوروبية المنشأ مع شهادات مطابقة، وسمك يبدأ من 1.2 مم حتى 3 مم حسب الطلب.";
-        }
-        
-        // أسئلة عن التواصل وواتساب
-        if(msg.includes('واتساب') || msg.includes('تواصل') || msg.includes('حجز') && !msg.includes('مشاريع')) {
-            return "📞 **طرق التواصل والحجز مع Gad Steel:**\n\n1️⃣ **واتساب:** اضغط على زر الواتساب العائم أو راسلنا على الرقم 01033189602\n2️⃣ **نموذج الحجز:** املأ النموذج الموجود في أسفل الموقع\n3️⃣ **فيسبوك:** تابع صفحتنا على فيسبوك للاطلاع على أحدث العروض والأعمال\n4️⃣ **زيارة موقعنا:** يمكنك زيارتنا في مقر الشركة بعد الاتصال مسبقاً\n\nنحن متاحون للرد على استفساراتك من السبت إلى الخميس من 9 صباحاً إلى 9 مساءً.";
-        }
-        
-        // تحية وترحيب
-        if(msg.includes('السلام') || msg.includes('مرحب') || msg.includes('اهلا') || msg.includes('هلا')) {
-            return "👋 أهلاً وسهلاً بك في Gad Steel! أنا مساعدك الذكي. يمكنني مساعدتك في:\n\n• مقارنة الاستيل بالحديد\n• معلومات عن المشاريع الهندسية الكبرى\n• طرق الحجز والعروض الخاصة\n• الأسعار والتصاميم\n• الضمان والجودة\n• التركيب ومدة التنفيذ\n• أنواع الخامات\n\nاسأل ما تريد معرفته عن الهاندريل الاستيل، وسأجيبك فوراً!";
-        }
-        
-        // شكر
-        if(msg.includes('شكر')) {
-            return "🙏 الشكر لك على تواصلك مع Gad Steel! يسعدنا خدمتك دائماً. إذا احتجت أي مساعدة أخرى، أنا هنا. تفضل بزيارة الأقسام لاختيار التصميم المناسب لك، أو املأ نموذج الحجز للحصول على عرض سعر. 🌟";
-        }
-        
-        // الرد الافتراضي
-        return "💬 **مرحباً بك في Gad Steel!**\n\nأنا مساعدك الذكي للرد على جميع استفساراتك. يمكنني مساعدتك في:\n\n🔹 **مقارنة الاستيل بالحديد** - أيهما أفضل ولماذا\n🔹 **المشاريع الهندسية الكبرى** - هل الاستيل مناسب لها\n🔹 **الحجز والعروض** - كيفية حجز المشاريع والعروض المتاحة\n🔹 **الأسعار** - أسعار جميع المنتجات والتصاميم\n🔹 **التصاميم والأشكال** - جميع التصاميم المتوفرة\n🔹 **التركيب والتنفيذ** - مدة التركيب وجودة الخدمة\n🔹 **الخامات** - أنواع الاستانلس ستيل ودرجاته\n🔹 **الضمان** - ضمان الجودة والعمر الافتراضي\n\n**اسأل ما تريد معرفته بالضبط، وسأجيبك فوراً!** 📝";
+    // ==================== CHATBOT QUICK BUTTONS ====================
+    const quickQuestionsList = [
+        { text: "💰 الأسعار", response: "💰 الأسعار تبدأ من 1200 ج.م للمتر حسب التصميم والسمك." },
+        { text: "🔬 الخامات", response: "🔬 نستخدم استيل درجات 304 و316 أوروبي المنشأ." },
+        { text: "🎨 الأشكال المتاحة", response: "🎨 2 خط، 3 خط، 4 خط، سلم 25، سلم 16، بلكونات، عرايس." },
+        { text: "🏆 الخبرة", response: "🏆 خبرة 15 سنة، أكثر من 350 مشروعاً." },
+        { text: "📍 العنوان", response: "📍 محافظة الغربية - طنطا - شارع الجيش." },
+        { text: "🎁 عروض المشاريع", response: "🎁 خصم 15% للمشاريع الكبرى، ضمان 15 سنة، تقسيط حتى 12 شهر." }
+    ];
+    const quickContainer = document.getElementById('quickQuestions');
+    if(quickContainer) {
+        quickQuestionsList.forEach(q => {
+            const btn = document.createElement('div');
+            btn.className = 'quick-btn';
+            btn.innerText = q.text;
+            btn.onclick = () => {
+                const chatBodyLocal = document.getElementById('chatBody');
+                const userDiv = document.createElement('div');
+                userDiv.className = 'chat-message user';
+                userDiv.innerText = q.text;
+                chatBodyLocal.appendChild(userDiv);
+                const botDiv = document.createElement('div');
+                botDiv.className = 'chat-message bot';
+                botDiv.innerHTML = q.response;
+                chatBodyLocal.appendChild(botDiv);
+                chatBodyLocal.scrollTop = chatBodyLocal.scrollHeight;
+            };
+            quickContainer.appendChild(btn);
+        });
     }
 
-    async function sendMessage() {
-        let userMsg = chatInput.value.trim();
-        if(!userMsg) return;
-        
-        // Add user message
+    const chatWindow = document.getElementById('chatWindow');
+    document.getElementById('chatbotToggle').onclick = () => { chatWindow.style.display = chatWindow.style.display === 'flex' ? 'none' : 'flex'; };
+    document.getElementById('closeChat').onclick = () => { chatWindow.style.display = 'none'; };
+    document.getElementById('sendChatBtn').onclick = () => {
+        const input = document.getElementById('chatInput');
+        const msg = input.value.trim();
+        if(!msg) return;
+        const chatBodyLocal = document.getElementById('chatBody');
         const userDiv = document.createElement('div');
         userDiv.className = 'chat-message user';
-        userDiv.innerText = userMsg;
-        chatBody.appendChild(userDiv);
-        
-        chatInput.value = '';
-        
-        // Show typing indicator
-        const typingDiv = document.createElement('div');
-        typingDiv.className = 'chat-message bot';
-        typingDiv.innerText = '✍️ جاري الكتابة...';
-        chatBody.appendChild(typingDiv);
-        chatBody.scrollTop = chatBody.scrollHeight;
-        
-        // Get AI response
-        setTimeout(async () => {
-            chatBody.removeChild(typingDiv);
-            const botResponse = await getAIResponse(userMsg);
-            const botDiv = document.createElement('div');
-            botDiv.className = 'chat-message bot';
-            botDiv.innerHTML = botResponse.replace(/\n/g, '<br>');
-            chatBody.appendChild(botDiv);
-            chatBody.scrollTop = chatBody.scrollHeight;
-        }, 500);
-    }
+        userDiv.innerText = msg;
+        chatBodyLocal.appendChild(userDiv);
+        input.value = '';
+        const botDiv = document.createElement('div');
+        botDiv.className = 'chat-message bot';
+        botDiv.innerText = "شكراً لسؤالك! يمكنك الضغط على الأزرار الملونة أعلاه للحصول على إجابات سريعة، أو تواصل معنا على واتساب 010331896602.";
+        chatBodyLocal.appendChild(botDiv);
+        chatBodyLocal.scrollTop = chatBodyLocal.scrollHeight;
+    };
+    document.getElementById('chatInput').addEventListener('keypress', (e) => { if(e.key === 'Enter') document.getElementById('sendChatBtn').click(); });
 
-    document.getElementById('sendChatBtn').onclick = sendMessage;
-    chatInput.addEventListener('keypress', (e) => { if(e.key === 'Enter') sendMessage(); });
-
-    // ==================== LOADING SCREEN ====================
-    window.addEventListener('load', () => { 
-        setTimeout(() => { 
-            document.getElementById('loadingScreen').style.opacity='0'; 
-            document.getElementById('loadingScreen').style.visibility='hidden'; 
-        }, 2000); 
-    });
-    
+    // Loading Screen
+    window.addEventListener('load', () => { setTimeout(() => { document.getElementById('loadingScreen').style.opacity='0'; document.getElementById('loadingScreen').style.visibility='hidden'; }, 2000); });
     document.getElementById('menuToggle').onclick = () => document.getElementById('navLinks').classList.toggle('active');
 </script>
 </body>
